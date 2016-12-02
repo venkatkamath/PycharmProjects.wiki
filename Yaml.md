@@ -1,5 +1,6 @@
 Ain't Markup Langage
 
+Highlights:
 - can be used to serialize objects
 - capture the structure of data
 - comprises of scalars (primitive types), dict and list
@@ -7,4 +8,8 @@ Ain't Markup Langage
 - easy to read, indentation etc
 - extension is yml
 - install package pyaml to parse the yaml file
+
+Usecase:
+- data transfer format 
+- configuration file
  
